@@ -221,25 +221,6 @@ Esto permite asignar un repartidor de forma general o indicando directamente el 
 
 ---
 
-# ✅ Funcionalidades desarrolladas
-
-* Creación de una clase base `Pedido`.
-* Creación de tres clases especializadas.
-* Aplicación de herencia mediante `extends`.
-* Implementación de sobrescritura mediante `@Override`.
-* Implementación de sobrecarga de métodos.
-* Aplicación de polimorfismo.
-* Creación de objetos de cada tipo de pedido.
-* Asignación de repartidores según el tipo de servicio.
-* Validación de mochila térmica para pedidos de comida.
-* Validación de peso y embalaje para encomiendas.
-* Validación de cercanía y disponibilidad para pedidos Express.
-* Pruebas de funcionamiento mediante la clase `Main`.
-* Impresión de resultados y mensajes en consola.
-
----
-
-
 # ⚙️ Tecnologías utilizadas
 
 * **Lenguaje:** Java
